@@ -1,4 +1,5 @@
 # docs
 
-Planned home of design notes and experiments.
-Nothing here yet.
+Design notes and experiments.
+
+- [Phase 1: pipeline proof — 2022 Sindh flood](phase1-pipeline-proof.md)

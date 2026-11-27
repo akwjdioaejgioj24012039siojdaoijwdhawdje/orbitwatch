@@ -4,7 +4,7 @@
 
 Draw a boundary around a place you care about (a farm, a plot, a neighbourhood) and OrbitWatch tells you when free satellite imagery shows something has changed there: vegetation loss, flooding, new construction or burn scars. A locally hosted AI assistant then explains each change in plain language, so you don't need a remote-sensing background to understand it.
 
-> **Status:** Concept / idea stage. Nothing here is built yet. This repo tracks the design and progress as it gets built.
+> **Status:** Phase 1 (pipeline proof) is working on one test event: the 2022 Sindh floods (see [docs/phase1-pipeline-proof.md](docs/phase1-pipeline-proof.md)). The app, alerts and AI explanations are not built yet.
 
 ---
 
@@ -44,13 +44,13 @@ OrbitWatch hides that pipeline behind a simple loop: **draw an area → get an a
 |---|---|
 | Mobile app | React Native (Expo), map polygon drawing |
 | Backend | Firebase Firestore, Cloud Functions, Cloud Messaging (FCM) |
-| Satellite data | Sentinel-2, Landsat 8/9 via Google Earth Engine / Copernicus; ISRO Bhuvan |
+| Satellite data | Sentinel-2 L2A via the Earth Search STAC catalogue (AWS, no account needed); possible later options: Google Earth Engine, Landsat 8/9, ISRO Bhuvan |
 | Processing | Python (earthengine-api, rasterio, numpy) |
 | AI summaries | Local LLM via Ollama |
 
 ## Roadmap
 
-- [ ] **Phase 1: Pipeline proof:** compute NDVI/NDWI/NDBI for one hard-coded polygon and detect a known past change (e.g. a flood event)
+- [x] **Phase 1: Pipeline proof:** compute NDVI/NDWI/NDBI for one hard-coded polygon and detect a known past change (e.g. a flood event)
 - [ ] **Phase 2: Thresholds:** tune change thresholds against a seasonal baseline to cut false alarms from clouds and normal crop cycles
 - [ ] **Phase 3: App:** Expo app to draw and save geofences; Firestore storage
 - [ ] **Phase 4: Alerts:** scheduled checks + FCM push notifications with before/after images

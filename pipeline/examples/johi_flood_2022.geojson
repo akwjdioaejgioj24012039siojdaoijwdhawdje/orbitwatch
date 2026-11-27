@@ -1,0 +1,17 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Johi, Dadu district, Sindh (2022 Pakistan floods)",
+    "note": "Farmland west of Manchar Lake that was submerged in Aug-Sep 2022."
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[
+      [67.55, 26.58],
+      [67.70, 26.58],
+      [67.70, 26.70],
+      [67.55, 26.70],
+      [67.55, 26.58]
+    ]]
+  }
+}
