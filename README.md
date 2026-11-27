@@ -6,6 +6,8 @@ Draw a boundary around a place you care about (a farm, a plot, a neighbourhood) 
 
 > **Status:** Phase 1 (pipeline proof) is working on one test event: the 2022 Sindh floods (see [docs/phase1-pipeline-proof.md](docs/phase1-pipeline-proof.md)). The app, alerts and AI explanations are not built yet.
 
+📄 **Phase 1 write-up:** [docs/phase1-pipeline-proof.md](docs/phase1-pipeline-proof.md)
+
 ---
 
 ## Why
@@ -30,7 +32,7 @@ OrbitWatch hides that pipeline behind a simple loop: **draw an area → get an a
 ```
 
 1. **Geofence:** the user draws a polygon in the app. It is stored in Firestore.
-2. **Fetch:** a scheduled job pulls the latest cloud-free Sentinel-2 / Landsat scene for each polygon (Google Earth Engine / Copernicus, plus ISRO Bhuvan layers where useful).
+2. **Fetch:** a scheduled job pulls the latest cloud-free Sentinel-2 scene for each polygon via the Earth Search STAC catalogue (AWS), reading only the pixels inside the polygon.
 3. **Detect:** Python computes spectral indices inside the polygon and compares them against a seasonal baseline:
    - **NDVI**: vegetation health / loss
    - **NDWI**: water, flooding, waterlogging
