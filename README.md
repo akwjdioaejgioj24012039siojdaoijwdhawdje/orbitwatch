@@ -4,7 +4,7 @@
 
 Draw a boundary around a place you care about (a farm, a plot, a neighbourhood) and OrbitWatch tells you when free satellite imagery shows something has changed there: vegetation loss, flooding, new construction or burn scars. A locally hosted AI assistant then explains each change in plain language, so you don't need a remote-sensing background to understand it.
 
-> **Status:** Phase 1 (pipeline proof) is working on one test event: the 2022 Sindh floods (see [docs/phase1-pipeline-proof.md](docs/phase1-pipeline-proof.md)). The app, alerts and AI explanations are not built yet.
+> **Status:** Phase 1 (pipeline proof) is working on one test event: the 2022 Sindh floods. The app, alerts and AI explanations are not built yet.
 
 📄 **Phase 1 write-up:** [docs/phase1-pipeline-proof.md](docs/phase1-pipeline-proof.md)
 
